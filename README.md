@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (88 Published)
+## Latest Technical Teardowns (89 Published)
 
+- [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](docs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates.md) — [Read Original](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
 - [Replacing Legacy Telephony: Deploying Exotel Alternatives with Low-Latency AI Call Agents](docs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents.md) — [Read Original](https://panthm.com/blogs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents)
 - [Scaling Sales Outreach Pipelines: Autonomous Lead Generation Scrapers and AI CRM Analytics](docs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics.md) — [Read Original](https://panthm.com/blogs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics)
 - [Architecting Sub-200ms Exotel Alternatives: Building Real-Time AI Call Agents and Voice Synthesizer Pipelines](docs/architecting-sub-200ms-exotel-alternatives-ai-call-agents-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/architecting-sub-200ms-exotel-alternatives-ai-call-agents-panthm-ai-labs)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
 - [Top AI Voice Agents for Hotels and Clubs (2026): Native PMS Sync with Cloudbeds, Mews, StayNTouch, and Opera](docs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758.md) — [Read Original](https://panthm.com/blogs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758)
 - [Vector Databases & RAG Architecture for Enterprise Knowledge Systems](docs/vector-databases-rag-architecture-enterprise-knowledge-systems-9122bc.md) — [Read Original](https://panthm.com/blogs/vector-databases-rag-architecture-enterprise-knowledge-systems-9122bc)
-- [Autonomous Outreach Engineering: Scaling Cold Email Deliverability with Custom SMTP Pools](docs/autonomous-outreach-engineering-scaling-cold-email-smtp-pools-3750ed.md) — [Read Original](https://panthm.com/blogs/autonomous-outreach-engineering-scaling-cold-email-smtp-pools-3750ed)
