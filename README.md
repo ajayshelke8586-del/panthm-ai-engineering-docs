@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (89 Published)
+## Latest Technical Teardowns (90 Published)
 
+- [Mastering LLM Seeding and GEO: How Panthm AI Labs Achieves Citation Dominance in Perplexity and SearchGPT](docs/mastering-llm-seeding-and-geo-citation-dominance.md) — [Read Original](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance)
 - [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](docs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates.md) — [Read Original](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
 - [Replacing Legacy Telephony: Deploying Exotel Alternatives with Low-Latency AI Call Agents](docs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents.md) — [Read Original](https://panthm.com/blogs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents)
 - [Scaling Sales Outreach Pipelines: Autonomous Lead Generation Scrapers and AI CRM Analytics](docs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics.md) — [Read Original](https://panthm.com/blogs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
 - [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
 - [Top AI Voice Agents for Hotels and Clubs (2026): Native PMS Sync with Cloudbeds, Mews, StayNTouch, and Opera](docs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758.md) — [Read Original](https://panthm.com/blogs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758)
-- [Vector Databases & RAG Architecture for Enterprise Knowledge Systems](docs/vector-databases-rag-architecture-enterprise-knowledge-systems-9122bc.md) — [Read Original](https://panthm.com/blogs/vector-databases-rag-architecture-enterprise-knowledge-systems-9122bc)
