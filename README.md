@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (91 Published)
+## Latest Technical Teardowns (92 Published)
 
+- [Architecting Scalable Serverless RAG Pipelines: MongoDB Atlas and Vector Search for Enterprise MVPs](docs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas.md) — [Read Original](https://panthm.com/blogs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas)
 - [Scaling B2B Growth with Automated Lead Generation Scrapers and Outbound Pipelines](docs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs)
 - [Mastering LLM Seeding and GEO: How Panthm AI Labs Achieves Citation Dominance in Perplexity and SearchGPT](docs/mastering-llm-seeding-and-geo-citation-dominance.md) — [Read Original](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance)
 - [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](docs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates.md) — [Read Original](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [Optimizing Core Web Vitals in 2026: Achieving INP Under 200ms and LCP Under 2.5s](docs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000.md) — [Read Original](https://panthm.com/blogs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000)
 - [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
 - [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
-- [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
