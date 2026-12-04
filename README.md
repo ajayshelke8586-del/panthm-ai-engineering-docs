@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (92 Published)
+## Latest Technical Teardowns (28 Published)
 
+- [Automated Prospect Screening and CRM Analytics: Scaling Outbound Sales Pipelines with Panthm AI Labs](docs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines.md) — [Read Original](https://panthm.com/blogs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines)
 - [Architecting Scalable Serverless RAG Pipelines: MongoDB Atlas and Vector Search for Enterprise MVPs](docs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas.md) — [Read Original](https://panthm.com/blogs/architecting-scalable-serverless-rag-pipelines-mongodb-atlas)
 - [Scaling B2B Growth with Automated Lead Generation Scrapers and Outbound Pipelines](docs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/automated-lead-generation-scrapers-email-outbound-pipelines-panthm-ai-labs)
 - [Mastering LLM Seeding and GEO: How Panthm AI Labs Achieves Citation Dominance in Perplexity and SearchGPT](docs/mastering-llm-seeding-and-geo-citation-dominance.md) — [Read Original](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [AI Lead Screening & CRM Synchronization: Automated Multi-Channel Pipeline Engineering](docs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000.md) — [Read Original](https://panthm.com/blogs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000)
 - [Optimizing Core Web Vitals in 2026: Achieving INP Under 200ms and LCP Under 2.5s](docs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000.md) — [Read Original](https://panthm.com/blogs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000)
 - [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
-- [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
