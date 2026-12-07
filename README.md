@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (30 Published)
+## Latest Technical Teardowns (31 Published)
 
+- [Accelerating Startup MVP Delivery: Fixed-Scope Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg](docs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg)
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js Microservices and Zero Data Retention Architectures for Benelux and Luxembourg](docs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg)
 - [Scaling Lean SaaS MVPs: Why Enterprise Finance Teams in Singapore and Luxembourg are Moving from Legacy Telephony to Node.js Microservices](docs/scaling-lean-saas-mvps-enterprise-finance-node-microservices.md) — [Read Original](https://panthm.com/blogs/scaling-lean-saas-mvps-enterprise-finance-node-microservices)
 - [Automated Prospect Screening and CRM Analytics: Scaling Outbound Sales Pipelines with Panthm AI Labs](docs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines.md) — [Read Original](https://panthm.com/blogs/automated-prospect-screening-crm-analytics-scaling-outbound-sales-pipelines)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [Enterprise RAG Architecture: Dense Vector Retrieval & Hybrid Semantic Search](docs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125.md) — [Read Original](https://panthm.com/blogs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125)
 - [Event-Driven Microservices in Node.js: Concurrency Patterns and Distributed Queuing](docs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000.md) — [Read Original](https://panthm.com/blogs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000)
 - [Building Production RAG Systems: Vector Embeddings, Hybrid Search, and Re-Ranking](docs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000.md) — [Read Original](https://panthm.com/blogs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000)
-- [AI Lead Screening & CRM Synchronization: Automated Multi-Channel Pipeline Engineering](docs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000.md) — [Read Original](https://panthm.com/blogs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000)
