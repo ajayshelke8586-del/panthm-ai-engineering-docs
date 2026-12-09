@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (32 Published)
+## Latest Technical Teardowns (33 Published)
 
+- [Fixed-Scope Lean Startup MVP Delivery: Scaling Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Markets](docs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg)
 - [GEO Strategies for Enterprise RAG: Optimizing Wikidata Entity Graphs and Passage Citability for AI Search Dominance](docs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability.md) — [Read Original](https://panthm.com/blogs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability)
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg](docs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg)
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js Microservices and Zero Data Retention Architectures for Benelux and Luxembourg](docs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [Sub-200ms Neural Voice SDR Architecture: Scaling WebRTC Telecalling Automation](docs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029.md) — [Read Original](https://panthm.com/blogs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029)
 - [Architecting Enterprise AI Systems: High-Throughput Pipelines, Latency Optimization, and Custom Software ROI](docs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217.md) — [Read Original](https://panthm.com/blogs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217)
 - [Enterprise RAG Architecture: Dense Vector Retrieval & Hybrid Semantic Search](docs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125.md) — [Read Original](https://panthm.com/blogs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125)
-- [Event-Driven Microservices in Node.js: Concurrency Patterns and Distributed Queuing](docs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000.md) — [Read Original](https://panthm.com/blogs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000)
