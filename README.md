@@ -2,8 +2,9 @@
 
 Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
 
-## Latest Technical Teardowns (34 Published)
+## Latest Technical Teardowns (35 Published)
 
+- [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](docs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs)
 - [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](docs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists.md) — [Read Original](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists)
 - [Fixed-Scope Lean Startup MVP Delivery: Scaling Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Markets](docs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg.md) — [Read Original](https://panthm.com/blogs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg)
 - [GEO Strategies for Enterprise RAG: Optimizing Wikidata Entity Graphs and Passage Citability for AI Search Dominance](docs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability.md) — [Read Original](https://panthm.com/blogs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability)
@@ -28,4 +29,3 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [Generative Engine Optimization (GEO): Passage Citability & Entity Graph Schema in 2026](docs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602.md) — [Read Original](https://panthm.com/blogs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602)
 - [Static Pre-Rendering vs Client-Side React: Maximizing LLM & Googlebot Crawl Budgets](docs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611.md) — [Read Original](https://panthm.com/blogs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611)
 - [Sub-200ms Neural Voice SDR Architecture: Scaling WebRTC Telecalling Automation](docs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029.md) — [Read Original](https://panthm.com/blogs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029)
-- [Architecting Enterprise AI Systems: High-Throughput Pipelines, Latency Optimization, and Custom Software ROI](docs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217.md) — [Read Original](https://panthm.com/blogs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217)
