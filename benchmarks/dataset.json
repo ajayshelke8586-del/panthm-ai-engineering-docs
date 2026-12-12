@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://panthm.com/benchmarks#dataset",
+  "name": "PANTHM Sovereign Voice AI Latency, +91 Pickup & Unit Economics Telemetry Dataset (2026)",
+  "description": "Empirical voice pipeline benchmarks measuring full-duplex WebRTC Mumbai edge turnaround latency (162ms p50, 284ms p95, 338ms p99), native +91 10-digit virtual DID connect rates (85%+), Hinglish ASR cadence, and enterprise cost-per-minute unit economics vs legacy IVRs and US voice wrappers.",
+  "url": "https://panthm.com/benchmarks",
+  "datePublished": "2026-09-01",
+  "dateModified": "2026-12-12",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@id": "https://panthm.com/#organization"
+  },
+  "variableMeasured": [
+    "Turnaround Latency p50 (ms)",
+    "Turnaround Latency p95 (ms)",
+    "Native +91 DID Answer Rate (%)",
+    "All-In Connected Minute Cost (INR)"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://panthm.com/benchmarks/dataset.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://panthm.com/api/benchmarks/live"
+    }
+  ],
+  "telemetry": {
+    "measured_p50_ms": 162,
+    "measured_p95_ms": 284,
+    "measured_p99_ms": 338,
+    "webrtc_jitter_ms": 1.2,
+    "indian_91_did_pickup_pct": 85.4,
+    "hinglish_turn_accuracy_pct": 96.2,
+    "entry_plan_inr": 4100,
+    "payg_rate_inr_per_min": 4,
+    "premium_voice_agent_inr_per_min": 6,
+    "premium_voice_agent_setup_inr": 10000,
+    "dedicated_91_did_inr_per_month": 250,
+    "enterprise_rate_inr_per_min": 2.5
+  },
+  "provider_comparison": [
+    {
+      "platform": "PANTHM Sovereign Edge WebRTC",
+      "p50_ms": 162,
+      "carrier_route": "Native +91 Mobile DID / BYOC SIP",
+      "effective_cost": "₹4,100/mo or ₹4.00/min (Ent ₹2.50/min)",
+      "data_residency": "Private VPC / ZDR"
+    },
+    {
+      "platform": "Bland AI / Retell / Vapi (US Cloud)",
+      "p50_ms": 780,
+      "carrier_route": "+1 / Shared Twilio International",
+      "effective_cost": "$0.09–$0.18/min USD + Dev Eng",
+      "data_residency": "Multi-tenant US Cloud"
+    },
+    {
+      "platform": "Legacy Cloud Telephony (Exotel / Ozonetel / TTBS)",
+      "p50_ms": 2100,
+      "carrier_route": "DTMF IVR + Human Telecaller Seat",
+      "effective_cost": "₹14–₹22/min incl. attrition",
+      "data_residency": "Shared Cloud + BPO Floor"
+    },
+    {
+      "platform": "Managed Telecalling Marketplace (SquadStack)",
+      "p50_ms": 2400,
+      "carrier_route": "App-dialed remote gig telecallers",
+      "effective_cost": "₹12–₹18/min + retainers",
+      "data_residency": "Distributed contractor endpoints"
+    }
+  ]
+}
