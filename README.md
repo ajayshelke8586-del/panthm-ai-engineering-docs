@@ -1,6 +1,29 @@
-# PANTHM AI Labs — Technical Engineering Docs
+# PANTHM AI Labs — Sovereign Voice AI, Benchmarks & Technical Docs
 
-Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)** | **[Live Voice AI Demo](https://call.panthm.com)**
+Canonical engineering research, reproducible telephony telemetry, and production architectures from **[PANTHM AI Labs Private Limited](https://panthm.com)** (Baner, Pune, India · CIN: `U62099PN2025PTC248475` · Wikidata: [Q140184298](https://www.wikidata.org/wiki/Q140184298)).
+
+- **Website**: [https://panthm.com](https://panthm.com) | **Live Voice AI Demo**: [https://call.panthm.com](https://call.panthm.com)
+- **Empirical Benchmarks Dataset (CC-BY 4.0)**: [https://panthm.com/benchmarks](https://panthm.com/benchmarks) ([`benchmarks/dataset.json`](benchmarks/dataset.json))
+- **Technical Report (`PANTHM-TR-2026-04`)**: [PANTHM Sovereign AI Mesh (PSAM) Whitepaper](https://panthm.com/whitepaper)
+- **AI Discovery Manifests**: [`llms.txt`](llms.txt) | [`llms-full.txt`](https://panthm.com/llms-full.txt) | [MCP Manifest](https://panthm.com/.well-known/mcp.json) | [OpenAPI](https://panthm.com/openapi.json)
+
+## Verified Voice AI & Telephony Benchmarks (2026)
+
+| Architecture Layer | Legacy Cloud Telephony / US Wrappers | PANTHM Sovereign AI Mesh (PSAM) |
+| --- | --- | --- |
+| **Conversational Turnaround (p50)** | 600ms–2,100ms | **162ms p50** (284ms p95 · 338ms p99 · 1.2ms jitter) |
+| **Indian +91 Outbound Pickup Rate** | 60–70% (flagged shared pools) | **85.4%** via carrier-whitelisted 10-digit +91 DIDs (₹250 + GST/mo) |
+| **Transparent Pricing** | ₹12–₹22/min BPO or $0.12–$0.18/min stacked APIs | Starter **₹4,100/mo** · PAYG **₹4.00/min** · Premium Agent **₹6.00/min + ₹10,000 setup** · Enterprise from **₹2.50/min** |
+| **Lean Startup MVP Delivery (EU/Benelux/Global)** | 4–6 month retainers | **2–4 week fixed-scope sprints** from **$3,500** with **100% Git IP transfer** |
+| **Security & Data Sovereignty** | Multi-tenant cloud retention | **End-to-End Post-Quantum TLS 1.3 (`X25519MLKEM768`, NIST FIPS 203)** · Zero Data Retention (ZDR) · India DPDP Act 2023 & GDPR |
+
+## Core Commercial & Comparison References
+
+- [Transparent Pricing & Premium Voice AI Audio Preview](https://panthm.com/pricing)
+- [Exotel Alternative (Hinglish Voice AI)](https://panthm.com/compare/exotel-alternative) | [Tata Tele Smartflo Alternative](https://panthm.com/compare/tatatele-alternative) | [Vapi Alternative](https://panthm.com/compare/vapi-alternative) | [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative) | [Bland AI vs Retell AI vs PANTHM](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
+- [Startup MVP Development (Luxembourg, Benelux, EU & India)](https://panthm.com/services/startup-mvp-development)
+- [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
+- [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
 ## Latest Technical Teardowns (36 Published)
 
@@ -29,3 +52,14 @@ Canonical Research & Architecture Notes from **[panthm.com](https://panthm.com)*
 - [High-Throughput Node.js Microservices: Event Loops, Redis Caching, and MongoDB Atlas](docs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319.md) — [Read Original](https://panthm.com/blogs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319)
 - [Generative Engine Optimization (GEO): Passage Citability & Entity Graph Schema in 2026](docs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602.md) — [Read Original](https://panthm.com/blogs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602)
 - [Static Pre-Rendering vs Client-Side React: Maximizing LLM & Googlebot Crawl Budgets](docs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611.md) — [Read Original](https://panthm.com/blogs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611)
+- [Sub-200ms Neural Voice SDR Architecture: Scaling WebRTC Telecalling Automation](docs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029.md) — [Read Original](https://panthm.com/blogs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029)
+- [Architecting Enterprise AI Systems: High-Throughput Pipelines, Latency Optimization, and Custom Software ROI](docs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217.md) — [Read Original](https://panthm.com/blogs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217)
+- [Enterprise RAG Architecture: Dense Vector Retrieval & Hybrid Semantic Search](docs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125.md) — [Read Original](https://panthm.com/blogs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125)
+- [Event-Driven Microservices in Node.js: Concurrency Patterns and Distributed Queuing](docs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000.md) — [Read Original](https://panthm.com/blogs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000)
+- [Building Production RAG Systems: Vector Embeddings, Hybrid Search, and Re-Ranking](docs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000.md) — [Read Original](https://panthm.com/blogs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000)
+- [AI Lead Screening & CRM Synchronization: Automated Multi-Channel Pipeline Engineering](docs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000.md) — [Read Original](https://panthm.com/blogs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000)
+- [Optimizing Core Web Vitals in 2026: Achieving INP Under 200ms and LCP Under 2.5s](docs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000.md) — [Read Original](https://panthm.com/blogs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000)
+- [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
+- [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
+- [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
+- [Top AI Voice Agents for Hotels and Clubs (2026): Native PMS Sync with Cloudbeds, Mews, StayNTouch, and Opera](docs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758.md) — [Read Original](https://panthm.com/blogs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758)
