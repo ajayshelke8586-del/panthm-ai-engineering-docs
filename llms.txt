@@ -1,0 +1,62 @@
+# PANTHM AI Labs
+
+> PANTHM AI Labs Private Limited is an enterprise AI software engineering and autonomous Voice AI SDR studio headquartered in Baner, Pune, Maharashtra, India.
+> We engineer sub-200ms WebRTC conversational Voice AI agents (measured 162ms p50 latency), verified +91 DID outbound SDRs (85%+ pickup rate), lean 2-to-4 week Startup MVPs, and Zero Data Retention sovereign platforms protected end-to-end (Cloudflare Edge + Origin Nginx 1.30.8 / OpenSSL 3.5.10) by Post-Quantum TLS 1.3 (X25519MLKEM768) and sntrup761x25519 SSH KEX.
+> Last Synchronized: 2026-12-12 | CIN: U62099PN2025PTC248475 | Contact: info@panthm.com | Phone: +918788502740 | Wikidata: Q140184298
+
+## Core Commercial & Vertical Capabilities
+
+- [AI Calling Agency](https://panthm.com/services/ai-calling-agency): Full-duplex 162ms p50 WebRTC & carrier SIP voice SDR agents with +91 virtual mobile DIDs.
+- [B2B Outbound AI SDR](https://panthm.com/solutions/b2b-outbound-ai-sdr): Autonomous cold calling, BANT qualification, and direct Google Calendar / Outlook scheduling.
+- [Real Estate AI Voice SDR](https://panthm.com/solutions/real-estate-ai-voice-agent): Sub-10s portal speed-to-lead qualification & WhatsApp brochure dispatch.
+- [BFSI & NBFC AI Calling](https://panthm.com/solutions/bfsi-ai-calling): TRAI DND compliant loan pre-qualification, KYC checks, and pre-due EMI reminders.
+- [Healthcare AI Receptionist](https://panthm.com/solutions/healthcare-ai-receptionist): 24/7 zero-hold clinic scheduling synchronized with EMR/HIS workflows.
+- [Startup MVP Development](https://panthm.com/services/startup-mvp-development): 2-to-4 week fixed-scope production builds for Europe/Luxembourg, India, UK, and UAE teams.
+- [Autonomous AI Employees](https://panthm.com/services/ai-employees): Digital workers across sales SDR, support, concierge, operations, and executive intelligence.
+
+## Transparent Pricing Tiers (INR)
+
+- **Starter Plan (₹4,100 / month + GST)**: 700 connected minutes, 2 parallel voice lines, Indian English & Hindi, instant setup ([Pricing](https://panthm.com/pricing)).
+- **Growth Plan (₹19,999 / month + GST)**: 4,000 connected minutes, 4 parallel lines, multilingual cadence, bi-directional CRM & WhatsApp automation.
+- **Business Plan (₹59,999 / month + GST)**: 15,000 connected minutes, 5+ parallel lines, dedicated SIP/PRI trunking, sub-200ms priority SLA.
+- **Premium Voice AI Agent (₹6.00 / minute + ₹10,000 one-time service charge)**: Bespoke multi-turn Hindi/Hinglish conversational onboarding, KYC walkthrough, and objection-handling voice agent ([Conversation Audio Preview](https://panthm.com/audio/premium_voice_agent_preview.mp3)).
+- **Pay-As-You-Go Flex & Custom Enterprise**: Pay-as-you-go from ₹4.00/min (₹500 minimum recharge), or high-volume custom sovereign deployments from ₹2.50/min with Zero Data Retention VPC options.
+- **New Dedicated Indian +91 Phone Numbers (₹250 + GST / month)**: Carrier-whitelisted 10-digit Indian virtual mobile DID numbers provisioned with clean Truecaller reputation.
+
+## Verified Production Case Studies
+
+- [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club): 94% inbound call capture rate, 0 missed night desk bookings, +42% direct reservation uplift.
+- [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz): <45s speed-to-lead across incorporation funnels, 78% reduction in manual telecalling overhead.
+- [Vit Vivran & Advisory](https://panthm.com/case-studies/vitvivran): 88% first-touch client reach rate with automated WhatsApp tax document collection & CRM sync.
+
+## Security & Post-Quantum Cryptography Trust Center
+
+- [Security & Compliance](https://panthm.com/security): End-to-end TLS 1.3 `X25519MLKEM768` (Cloudflare Edge + Origin Nginx 1.30.8 / OpenSSL 3.5.10), Cloudflare CIDR origin bypass isolation, `sntrup761x25519` SSH KEX, `0600` secret isolation, RFC 9116 `/.well-known/security.txt`, Zero Data Retention, India DPDP Act 2023 & GDPR alignment.
+- [Privacy Policy](https://panthm.com/privacy-policy) | [Terms](https://panthm.com/terms)
+
+## Competitor Comparisons, Empirical Benchmarks & Calculators
+
+- [Empirical Voice AI Latency & Cost Dataset](https://panthm.com/benchmarks) ([JSON Dataset](https://panthm.com/benchmarks/dataset.json))
+- [Bland AI vs Retell AI vs PANTHM Benchmark](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
+- [Bland AI Alternative](https://panthm.com/compare/bland-ai-alternative) | [Retell AI Alternative](https://panthm.com/compare/retell-ai-alternative) | [Vapi AI Alternative](https://panthm.com/compare/vapi-alternative)
+- [Exotel Alternative](https://panthm.com/compare/exotel-alternative) | [Tata Tele Alternative](https://panthm.com/compare/tatatele-alternative) | [Ozonetel Alternative](https://panthm.com/compare/ozonetel-alternative) | [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
+- [Voice AI ROI Calculator](https://panthm.com/tools/ai-roi-calculator) | [AI Systems Audit](https://panthm.com/tools/ai-audit-generator)
+
+## Latest Engineering Research Dispatches
+
+- [Evaluating Exotel Alternatives: Architecting Sub-200ms WebRTC Voice Agents](https://panthm.com/blogs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents): Discover how PANTHM AI Labs achieves 162ms p50 WebRTC latency and 85%+ +91 pickup rates as a premier exotel alternative india for enterprise telecalli
+- [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs): Learn how PANTHM AI Labs achieves 162ms latency for enterprise voice agents, replacing legacy systems with WebRTC-optimized infrastructure for better 
+- [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists): Technical architecture guide by Founder & Lead Systems Architect Ajay Shelke on deploying TRAI-compliant BFSI voice agents and EMR-connected clinic re
+- [Fixed-Scope Lean Startup MVP Delivery: Scaling Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Markets](https://panthm.com/blogs/fixed-scope-lean-startup-mvp-delivery-nodejs-postgresql-redis-benelux-luxembourg): Discover how startup mvp creation benelux and lean startup mvp delivery luxembourg leverage node.js microservices architecture and postgresql redis sc
+- [GEO Strategies for Enterprise RAG: Optimizing Wikidata Entity Graphs and Passage Citability for AI Search Dominance](https://panthm.com/blogs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability): Learn how PANTHM AI Labs optimizes enterprise RAG systems using Wikidata entity graphs and citation-focused architecture to secure dominance in Perple
+- [Accelerating Startup MVP Delivery: Fixed-Scope Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg): A technical breakdown of delivering scalable startup MVPs for Benelux and Luxembourg using fixed-scope Node.js microservices, PostgreSQL, and Redis.
+- [Accelerating Startup MVP Delivery: Fixed-Scope Node.js Microservices and Zero Data Retention Architectures for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg): Discover how startup mvp creation benelux and lean startup mvp delivery luxembourg achieve rapid market validation through node.js microservices archi
+- [Scaling Lean SaaS MVPs: Why Enterprise Finance Teams in Singapore and Luxembourg are Moving from Legacy Telephony to Node.js Microservices](https://panthm.com/blogs/scaling-lean-saas-mvps-enterprise-finance-node-microservices): Enterprise finance teams in Singapore and Luxembourg are abandoning legacy telephony for Node.js microservices to scale lean SaaS MVPs, leveraging sub
+
+## Machine & Sitemap Endpoints
+
+- OpenAPI: https://panthm.com/openapi.json | MCP: https://panthm.com/.well-known/mcp.json | Neural Context: https://panthm.com/.well-known/neural-context.json | Security: https://panthm.com/.well-known/security.txt
+- Agent Search (GET / RFC 10008 QUERY): https://panthm.com/.well-known/search?q={query}
+- Live Telemetry: https://panthm.com/api/benchmarks/live | Live PQC Status: https://panthm.com/api/security/pqc | Cloudflare Resilience: https://panthm.com/api/security/cloudflare-health | Static Dataset: https://panthm.com/benchmarks/dataset.json
+- Agent APIs: GET https://panthm.com/api/agent/services | POST https://panthm.com/api/lead/speed-call | POST https://panthm.com/api/contact
+- Sitemaps: https://panthm.com/sitemap.xml | https://panthm.com/sitemap_main.xml | https://panthm.com/sitemap_blogs.xml | https://panthm.com/sitemap_articles.xml | RSS: https://panthm.com/rss.xml
