@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (36 Published)
+## Latest Technical Teardowns (37 Published)
 
+- [Lean Startup MVP Delivery in Benelux and Luxembourg: Architecting Node.js, PostgreSQL, and Redis Microservices with Zero Data Retention](docs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis.md) — [Read Original](https://panthm.com/blogs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis)
 - [Evaluating Exotel Alternatives: Architecting Sub-200ms WebRTC Voice Agents](docs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents.md) — [Read Original](https://panthm.com/blogs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents)
 - [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](docs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs)
 - [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](docs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists.md) — [Read Original](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
 - [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
 - [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
-- [Top AI Voice Agents for Hotels and Clubs (2026): Native PMS Sync with Cloudbeds, Mews, StayNTouch, and Opera](docs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758.md) — [Read Original](https://panthm.com/blogs/top-ai-voice-agents-hotels-clubs-pms-sync-1787815010758)
