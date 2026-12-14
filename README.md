@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (37 Published)
+## Latest Technical Teardowns (38 Published)
 
+- [Deploying Sub-200ms Voice AI SDRs for BFSI & NBFC Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336)
 - [Lean Startup MVP Delivery in Benelux and Luxembourg: Architecting Node.js, PostgreSQL, and Redis Microservices with Zero Data Retention](docs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis.md) — [Read Original](https://panthm.com/blogs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis)
 - [Evaluating Exotel Alternatives: Architecting Sub-200ms WebRTC Voice Agents](docs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents.md) — [Read Original](https://panthm.com/blogs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents)
 - [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](docs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Optimizing Core Web Vitals in 2026: Achieving INP Under 200ms and LCP Under 2.5s](docs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000.md) — [Read Original](https://panthm.com/blogs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000)
 - [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
 - [WhatsApp Business API Automation: High-Conversion Conversational Flows for Real Estate](docs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000.md) — [Read Original](https://panthm.com/blogs/whatsapp-business-api-automation-conversational-flows-real-estate-1788004200000)
-- [Autonomous AI Telecalling: Replacing Manual Cold Calling with Sub-200ms Voice SDRs](docs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000.md) — [Read Original](https://panthm.com/blogs/autonomous-ai-telecalling-replacing-manual-cold-calling-sub200ms-voice-sdrs-1787917800000)
