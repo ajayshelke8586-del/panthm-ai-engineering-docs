@@ -1,8 +1,8 @@
 # PANTHM AI Labs
 
-> PANTHM AI Labs Private Limited is an enterprise AI software engineering and autonomous Voice AI SDR studio headquartered in Baner, Pune, Maharashtra, India.
+> **We solve business problems.** PANTHM AI Labs Private Limited is an enterprise AI software engineering and autonomous Voice AI SDR studio headquartered in Baner, Pune, Maharashtra, India.
 > We engineer sub-200ms WebRTC conversational Voice AI agents (measured 162ms p50 latency), verified +91 DID outbound SDRs (85%+ pickup rate), lean 2-to-4 week Startup MVPs, and Zero Data Retention sovereign platforms protected end-to-end (Cloudflare Edge + Origin Nginx 1.30.8 / OpenSSL 3.5.10) by Post-Quantum TLS 1.3 (X25519MLKEM768) and sntrup761x25519 SSH KEX.
-> Last Synchronized: 2026-12-12 | CIN: U62099PN2025PTC248475 | Contact: info@panthm.com | Phone: +918788502740 | Wikidata: Q140184298
+> Last Synchronized: 2026-12-13 | CIN: U62099PN2025PTC248475 | Contact: info@panthm.com | Phone: +918788502740 | Wikidata: Q140184298
 
 ## Core Commercial & Vertical Capabilities
 
@@ -39,11 +39,13 @@
 - [Empirical Voice AI Latency & Cost Dataset](https://panthm.com/benchmarks) ([JSON Dataset](https://panthm.com/benchmarks/dataset.json))
 - [Bland AI vs Retell AI vs PANTHM Benchmark](https://panthm.com/compare/bland-ai-vs-retell-ai-vs-panthm)
 - [Bland AI Alternative](https://panthm.com/compare/bland-ai-alternative) | [Retell AI Alternative](https://panthm.com/compare/retell-ai-alternative) | [Vapi AI Alternative](https://panthm.com/compare/vapi-alternative)
-- [Exotel Alternative](https://panthm.com/compare/exotel-alternative) | [Tata Tele Alternative](https://panthm.com/compare/tatatele-alternative) | [Ozonetel Alternative](https://panthm.com/compare/ozonetel-alternative) | [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
+- [Exotel Alternative](https://panthm.com/compare/exotel-alternative) | [Knowlarity Alternative](https://panthm.com/compare/knowlarity-alternative) | [Bolna vs Sarvam vs PANTHM](https://panthm.com/compare/bolna-vs-sarvam-vs-panthm) | [Tata Tele Alternative](https://panthm.com/compare/tatatele-alternative) | [Ozonetel Alternative](https://panthm.com/compare/ozonetel-alternative) | [SquadStack Alternative](https://panthm.com/compare/squadstack-alternative)
+- [AI Calling Singapore](https://panthm.com/solutions/ai-calling-singapore) | [AI Logistics UAE](https://panthm.com/solutions/ai-logistics-uae)
 - [Voice AI ROI Calculator](https://panthm.com/tools/ai-roi-calculator) | [AI Systems Audit](https://panthm.com/tools/ai-audit-generator)
 
 ## Latest Engineering Research Dispatches
 
+- [Lean Startup MVP Delivery in Benelux and Luxembourg: Architecting Node.js, PostgreSQL, and Redis Microservices with Zero Data Retention](https://panthm.com/blogs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis): Discover how startup mvp creation benelux and lean startup mvp delivery luxembourg utilize Node.js, PostgreSQL, and Redis microservices with zero data
 - [Evaluating Exotel Alternatives: Architecting Sub-200ms WebRTC Voice Agents](https://panthm.com/blogs/evaluating-exotel-alternatives-architecting-sub-200ms-webrtc-voice-agents): Discover how PANTHM AI Labs achieves 162ms p50 WebRTC latency and 85%+ +91 pickup rates as a premier exotel alternative india for enterprise telecalli
 - [Replacing Exotel: Architecting Sub-200ms AI Calling Infrastructure with PANTHM AI Labs](https://panthm.com/blogs/replacing-exotel-architecting-sub-200ms-ai-calling-infrastructure-with-panthm-ai-labs): Learn how PANTHM AI Labs achieves 162ms latency for enterprise voice agents, replacing legacy systems with WebRTC-optimized infrastructure for better 
 - [Deploying TRAI-Compliant BFSI Voice Agents and EMR-Connected Clinic Receptionists: Vertical AI Agent Architecture for High-Intent Lead Qualification](https://panthm.com/blogs/deploying-trai-compliant-bfsi-voice-agents-emr-connected-clinic-receptionists): Technical architecture guide by Founder & Lead Systems Architect Ajay Shelke on deploying TRAI-compliant BFSI voice agents and EMR-connected clinic re
@@ -51,7 +53,6 @@
 - [GEO Strategies for Enterprise RAG: Optimizing Wikidata Entity Graphs and Passage Citability for AI Search Dominance](https://panthm.com/blogs/geo-strategies-enterprise-rag-wikidata-entity-graphs-passage-citability): Learn how PANTHM AI Labs optimizes enterprise RAG systems using Wikidata entity graphs and citation-focused architecture to secure dominance in Perple
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-postgresql-redis-microservices-benelux-luxembourg): A technical breakdown of delivering scalable startup MVPs for Benelux and Luxembourg using fixed-scope Node.js microservices, PostgreSQL, and Redis.
 - [Accelerating Startup MVP Delivery: Fixed-Scope Node.js Microservices and Zero Data Retention Architectures for Benelux and Luxembourg](https://panthm.com/blogs/accelerating-startup-mvp-delivery-fixed-scope-nodejs-microservices-zero-data-retention-benelux-luxembourg): Discover how startup mvp creation benelux and lean startup mvp delivery luxembourg achieve rapid market validation through node.js microservices archi
-- [Scaling Lean SaaS MVPs: Why Enterprise Finance Teams in Singapore and Luxembourg are Moving from Legacy Telephony to Node.js Microservices](https://panthm.com/blogs/scaling-lean-saas-mvps-enterprise-finance-node-microservices): Enterprise finance teams in Singapore and Luxembourg are abandoning legacy telephony for Node.js microservices to scale lean SaaS MVPs, leveraging sub
 
 ## Machine & Sitemap Endpoints
 
