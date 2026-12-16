@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (39 Published)
+## Latest Technical Teardowns (40 Published)
 
+- [Deploying Sub-200ms Voice AI SDRs for B2B Manufacturing Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-b2b-manufacturing-operations-1797381254467.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-b2b-manufacturing-operations-1797381254467)
 - [Deploying Sub-200ms Voice AI SDRs for Healthcare Clinics Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831)
 - [Deploying Sub-200ms Voice AI SDRs for BFSI & NBFC Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-bfsi-nbfc-operations-1797208206336)
 - [Lean Startup MVP Delivery in Benelux and Luxembourg: Architecting Node.js, PostgreSQL, and Redis Microservices with Zero Data Retention](docs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis.md) — [Read Original](https://panthm.com/blogs/lean-startup-mvp-delivery-benelux-luxembourg-nodejs-postgresql-redis)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Building Production RAG Systems: Vector Embeddings, Hybrid Search, and Re-Ranking](docs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000.md) — [Read Original](https://panthm.com/blogs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000)
 - [AI Lead Screening & CRM Synchronization: Automated Multi-Channel Pipeline Engineering](docs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000.md) — [Read Original](https://panthm.com/blogs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000)
 - [Optimizing Core Web Vitals in 2026: Achieving INP Under 200ms and LCP Under 2.5s](docs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000.md) — [Read Original](https://panthm.com/blogs/optimizing-core-web-vitals-2026-inp-lcp-performance-1788177000000)
-- [Decoupled Web Architecture: High-Performance Next.js and Vite Deployments for Enterprise](docs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000.md) — [Read Original](https://panthm.com/blogs/decoupled-web-architecture-high-performance-nextjs-vite-enterprise-1788090600000)
