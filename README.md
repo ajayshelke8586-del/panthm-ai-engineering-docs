@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (41 Published)
+## Latest Technical Teardowns (42 Published)
 
+- [Deploying Sub-200ms Voice AI SDRs for Logistics Dispatch Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037)
 - [Deploying Sub-200ms Voice AI SDRs for Hospitality PMS Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440)
 - [Deploying Sub-200ms Voice AI SDRs for B2B Manufacturing Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-b2b-manufacturing-operations-1797381254467.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-b2b-manufacturing-operations-1797381254467)
 - [Deploying Sub-200ms Voice AI SDRs for Healthcare Clinics Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-healthcare-clinics-operations-1797294608831)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Enterprise RAG Architecture: Dense Vector Retrieval & Hybrid Semantic Search](docs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125.md) — [Read Original](https://panthm.com/blogs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125)
 - [Event-Driven Microservices in Node.js: Concurrency Patterns and Distributed Queuing](docs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000.md) — [Read Original](https://panthm.com/blogs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000)
 - [Building Production RAG Systems: Vector Embeddings, Hybrid Search, and Re-Ranking](docs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000.md) — [Read Original](https://panthm.com/blogs/building-production-rag-systems-vector-embeddings-hybrid-search-1788349800000)
-- [AI Lead Screening & CRM Synchronization: Automated Multi-Channel Pipeline Engineering](docs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000.md) — [Read Original](https://panthm.com/blogs/ai-lead-screening-crm-synchronization-multichannel-pipeline-1788263400000)
