@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (43 Published)
+## Latest Technical Teardowns (44 Published)
 
+- [Deploying Sub-200ms Voice AI SDRs for Legal & Compliance Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-legal-compliance-operations-1797726719101.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-legal-compliance-operations-1797726719101)
 - [Deploying Sub-200ms Voice AI SDRs for SaaS Enterprises Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-saas-enterprises-operations-1797640206082.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-saas-enterprises-operations-1797640206082)
 - [Deploying Sub-200ms Voice AI SDRs for Logistics Dispatch Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-logistics-dispatch-operations-1797553806037)
 - [Deploying Sub-200ms Voice AI SDRs for Hospitality PMS Operations](docs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440.md) — [Read Original](https://panthm.com/blogs/deploying-sub-200ms-voice-ai-sdrs-for-hospitality-pms-operations-1797467405440)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Sub-200ms Neural Voice SDR Architecture: Scaling WebRTC Telecalling Automation](docs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029.md) — [Read Original](https://panthm.com/blogs/sub-200ms-neural-voice-sdr-architecture-webrtc-telecalling-1789605004029)
 - [Architecting Enterprise AI Systems: High-Throughput Pipelines, Latency Optimization, and Custom Software ROI](docs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217.md) — [Read Original](https://panthm.com/blogs/architecting-enterprise-ai-systems-pipelines-latency-roi-1789518603217)
 - [Enterprise RAG Architecture: Dense Vector Retrieval & Hybrid Semantic Search](docs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125.md) — [Read Original](https://panthm.com/blogs/enterprise-rag-architecture-vector-retrieval-semantic-search-1789479122125)
-- [Event-Driven Microservices in Node.js: Concurrency Patterns and Distributed Queuing](docs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000.md) — [Read Original](https://panthm.com/blogs/event-driven-microservices-nodejs-concurrency-distributed-queues-1788436200000)
