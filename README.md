@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (47 Published)
+## Latest Technical Teardowns (48 Published)
 
+- [Deploying Autonomous Workflow Agents for B2B Manufacturing Operations](docs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222)
 - [Deploying Autonomous Workflow Agents for Healthcare Clinics Operations](docs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099)
 - [Deploying Autonomous Workflow Agents for BFSI & NBFC Operations](docs/deploying-autonomous-workflow-agents-for-bfsi-nbfc-operations-1797899406464.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-bfsi-nbfc-operations-1797899406464)
 - [Deploying Autonomous Workflow Agents for Real Estate Operations](docs/deploying-autonomous-workflow-agents-for-real-estate-operations-1797813007780.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-real-estate-operations-1797813007780)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Rapid SaaS Prototyping: Building Production MVPs in 4 Weeks with React and Vite](docs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154.md) — [Read Original](https://panthm.com/blogs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154)
 - [High-Throughput Node.js Microservices: Event Loops, Redis Caching, and MongoDB Atlas](docs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319.md) — [Read Original](https://panthm.com/blogs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319)
 - [Generative Engine Optimization (GEO): Passage Citability & Entity Graph Schema in 2026](docs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602.md) — [Read Original](https://panthm.com/blogs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602)
-- [Static Pre-Rendering vs Client-Side React: Maximizing LLM & Googlebot Crawl Budgets](docs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611.md) — [Read Original](https://panthm.com/blogs/static-pre-rendering-vs-client-side-react-crawl-budgets-1789691403611)
