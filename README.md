@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (48 Published)
+## Latest Technical Teardowns (49 Published)
 
+- [Deploying Autonomous Workflow Agents for Hospitality PMS Operations](docs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740)
 - [Deploying Autonomous Workflow Agents for B2B Manufacturing Operations](docs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222)
 - [Deploying Autonomous Workflow Agents for Healthcare Clinics Operations](docs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099)
 - [Deploying Autonomous Workflow Agents for BFSI & NBFC Operations](docs/deploying-autonomous-workflow-agents-for-bfsi-nbfc-operations-1797899406464.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-bfsi-nbfc-operations-1797899406464)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Autonomous Outreach Infrastructure: Scaling Cold Email Deliverability with Custom SMTP Pools](docs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620.md) — [Read Original](https://panthm.com/blogs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620)
 - [Rapid SaaS Prototyping: Building Production MVPs in 4 Weeks with React and Vite](docs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154.md) — [Read Original](https://panthm.com/blogs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154)
 - [High-Throughput Node.js Microservices: Event Loops, Redis Caching, and MongoDB Atlas](docs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319.md) — [Read Original](https://panthm.com/blogs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319)
-- [Generative Engine Optimization (GEO): Passage Citability & Entity Graph Schema in 2026](docs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602.md) — [Read Original](https://panthm.com/blogs/generative-engine-optimization-passage-citability-schema-graphs-1789777803602)
