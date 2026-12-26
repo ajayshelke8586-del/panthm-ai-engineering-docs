@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (49 Published)
+## Latest Technical Teardowns (50 Published)
 
+- [Deploying Autonomous Workflow Agents for Logistics Dispatch Operations](docs/deploying-autonomous-workflow-agents-for-logistics-dispatch-operations-1798245006687.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-logistics-dispatch-operations-1798245006687)
 - [Deploying Autonomous Workflow Agents for Hospitality PMS Operations](docs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740)
 - [Deploying Autonomous Workflow Agents for B2B Manufacturing Operations](docs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-b2b-manufacturing-operations-1798072336222)
 - [Deploying Autonomous Workflow Agents for Healthcare Clinics Operations](docs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-healthcare-clinics-operations-1797985807099)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Case Study: Defending Enterprise Cloud Infrastructure Against the PHP2Shell (CVE-2026-109618) Zero-Day Wave](docs/case-study-php2shell-cve-2026-109618-enterprise-zero-day-defense.md) — [Read Original](https://panthm.com/blogs/case-study-php2shell-cve-2026-109618-enterprise-zero-day-defense)
 - [Autonomous Outreach Infrastructure: Scaling Cold Email Deliverability with Custom SMTP Pools](docs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620.md) — [Read Original](https://panthm.com/blogs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620)
 - [Rapid SaaS Prototyping: Building Production MVPs in 4 Weeks with React and Vite](docs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154.md) — [Read Original](https://panthm.com/blogs/rapid-saas-prototyping-production-mvp-react-vite-1789950604154)
-- [High-Throughput Node.js Microservices: Event Loops, Redis Caching, and MongoDB Atlas](docs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319.md) — [Read Original](https://panthm.com/blogs/high-throughput-nodejs-microservices-redis-mongodb-atlas-1789864203319)
