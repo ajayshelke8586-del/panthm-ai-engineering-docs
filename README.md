@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (51 Published)
+## Latest Technical Teardowns (52 Published)
 
+- [Accelerating Startup MVP Creation in Benelux: Building Fixed-Scope Node.js, PostgreSQL, and Redis Architectures with Zero Data Retention](docs/accelerating-startup-mvp-creation-benelux-nodejs-postgresql-redis.md) — [Read Original](https://panthm.com/blogs/accelerating-startup-mvp-creation-benelux-nodejs-postgresql-redis)
 - [Deploying Autonomous Workflow Agents for SaaS Enterprises Operations](docs/deploying-autonomous-workflow-agents-for-saas-enterprises-operations-1798331407043.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-saas-enterprises-operations-1798331407043)
 - [Deploying Autonomous Workflow Agents for Logistics Dispatch Operations](docs/deploying-autonomous-workflow-agents-for-logistics-dispatch-operations-1798245006687.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-logistics-dispatch-operations-1798245006687)
 - [Deploying Autonomous Workflow Agents for Hospitality PMS Operations](docs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740.md) — [Read Original](https://panthm.com/blogs/deploying-autonomous-workflow-agents-for-hospitality-pms-operations-1798158606740)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Generative Engine Optimization (GEO) for Conversational Workflows: Dominating ChatGPT Search and Perplexity Citations with Panthm AI Labs](docs/generative-engine-optimization-conversational-workflows-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/generative-engine-optimization-conversational-workflows-panthm-ai-labs)
 - [Scaling Enterprise Conversational Workflows: Architecting High-Throughput WhatsApp API Broadcast Pipelines and Automated CRM Synchronization with Panthm AI Labs](docs/scaling-enterprise-whatsapp-api-broadcast-pipelines-crm-synchronization.md) — [Read Original](https://panthm.com/blogs/scaling-enterprise-whatsapp-api-broadcast-pipelines-crm-synchronization)
 - [Case Study: Defending Enterprise Cloud Infrastructure Against the PHP2Shell (CVE-2026-109618) Zero-Day Wave](docs/case-study-php2shell-cve-2026-109618-enterprise-zero-day-defense.md) — [Read Original](https://panthm.com/blogs/case-study-php2shell-cve-2026-109618-enterprise-zero-day-defense)
-- [Autonomous Outreach Infrastructure: Scaling Cold Email Deliverability with Custom SMTP Pools](docs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620.md) — [Read Original](https://panthm.com/blogs/autonomous-outreach-infrastructure-scaling-cold-email-smtp-1790037003620)
