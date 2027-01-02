@@ -25,8 +25,9 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Verified Case Studies](https://panthm.com/case-studies): [Hotel Residency Club](https://panthm.com/case-studies/hotel-residency-club) · [SetIndiaBiz](https://panthm.com/case-studies/setindiabiz) · [Vit Vivran](https://panthm.com/case-studies/vitvivran)
 - [Security & Post-Quantum Trust Center](https://panthm.com/security)
 
-## Latest Technical Teardowns (56 Published)
+## Latest Technical Teardowns (57 Published)
 
+- [Mastering LLM Seeding and GEO: How to Optimize Passage Citability and Wikidata Entity Graphs for Perplexity and SearchGPT Dominance](docs/mastering-llm-seeding-and-geo-citation-dominance-jrum.md) — [Read Original](https://panthm.com/blogs/mastering-llm-seeding-and-geo-citation-dominance-jrum)
 - [Architecting Zero Data Retention SaaS MVPs: Node.js, PostgreSQL, and Redis Microservices for Benelux and Luxembourg Startups](docs/architecting-zero-data-retention-saas-mvps-nodejs-postgresql-redis.md) — [Read Original](https://panthm.com/blogs/architecting-zero-data-retention-saas-mvps-nodejs-postgresql-redis)
 - [Scaling Startup MVP Creation in Benelux: Architectural Strategies Using Node.js, PostgreSQL, Redis, and Zero Data Retention](docs/scaling-startup-mvp-creation-benelux-architectural-strategies.md) — [Read Original](https://panthm.com/blogs/scaling-startup-mvp-creation-benelux-architectural-strategies)
 - [Maximizing GEO Tools and Prompt-Run Frequencies: Scaling Citation Frequency in Perplexity and SearchGPT for Enterprise Growth](docs/maximizing-geo-tools-and-prompt-run-frequencies-scaling-citation-frequency.md) — [Read Original](https://panthm.com/blogs/maximizing-geo-tools-and-prompt-run-frequencies-scaling-citation-frequency)
@@ -62,4 +63,3 @@ Canonical engineering research, reproducible telephony telemetry, and production
 - [Scaling Virtual WhatsApp Business Systems: Architecting Interactive Messaging Funnels and Automated CRM Updates with Panthm AI Labs](docs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates.md) — [Read Original](https://panthm.com/blogs/scaling-virtual-whatsapp-business-systems-interactive-messaging-funnels-automated-crm-updates)
 - [Replacing Legacy Telephony: Deploying Exotel Alternatives with Low-Latency AI Call Agents](docs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents.md) — [Read Original](https://panthm.com/blogs/replacing-legacy-telephony-exotel-alternatives-low-latency-ai-call-agents)
 - [Scaling Sales Outreach Pipelines: Autonomous Lead Generation Scrapers and AI CRM Analytics](docs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics.md) — [Read Original](https://panthm.com/blogs/scaling-sales-outreach-pipelines-autonomous-lead-generation-scrapers-ai-crm-analytics)
-- [Architecting Sub-200ms Exotel Alternatives: Building Real-Time AI Call Agents and Voice Synthesizer Pipelines](docs/architecting-sub-200ms-exotel-alternatives-ai-call-agents-panthm-ai-labs.md) — [Read Original](https://panthm.com/blogs/architecting-sub-200ms-exotel-alternatives-ai-call-agents-panthm-ai-labs)
